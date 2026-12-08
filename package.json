@@ -1,16 +1,13 @@
 {
-    "name": "turnos",
-    "private": true,
-    "workspaces": [
-        "apps/*",
-        "packages/*"
-    ],
-    "scripts": {
-        "lint": "biome check .",
-        "format": "biome format --write .",
-        "typecheck": "bun run --filter '*' typecheck"
-    },
-    "devDependencies": {
-        "@biomejs/biome": "^1.9.4"
-    }
+  "name": "turnos",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4"
+  }
 }
