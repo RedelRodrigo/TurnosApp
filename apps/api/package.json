@@ -12,18 +12,25 @@
     "db:studio": "bun --env-file=../../.env drizzle-kit studio"
   },
   "dependencies": {
+    "@turnos/shared": "workspace:*",
+    "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "drizzle-orm": "^0.38.3",
     "express": "^5.0.1",
+    "express-rate-limit": "^7.5.0",
     "helmet": "^8.0.0",
     "pg": "^8.13.1"
   },
   "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cookie-parser": "^1.4.8",
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
     "@types/node": "^22.0.0",
     "@types/pg": "^8.11.10",
+    "@types/supertest": "^6.0.2",
     "drizzle-kit": "^0.30.4",
+    "supertest": "^7.0.0",
     "typescript": "^7.0.2"
   }
 }

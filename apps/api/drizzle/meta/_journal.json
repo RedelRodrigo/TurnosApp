@@ -8,6 +8,27 @@
       "when": 1796769072205,
       "tag": "0000_clever_lorna_dane",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796772539040,
+      "tag": "0001_new_texas_twister",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796772633969,
+      "tag": "0002_complete_khan",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796834023205,
+      "tag": "0003_aberrant_frog_thor",
+      "breakpoints": true
     }
   ]
 }

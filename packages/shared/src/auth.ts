@@ -33,6 +33,7 @@ export const UserResponseSchema = z.object({
   email: z.string().email(),
   fullName: z.string(),
   phone: z.string().nullable(),
+  isAdmin: z.boolean(),
   createdAt: z.string().datetime(),
 })
 
